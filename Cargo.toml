@@ -48,7 +48,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 uuid = { version = "1.23", features = ["v4"] }
 ulid = "3.0"
-svix-ksuid = "0.10"
+svix-ksuid = "0.11"
 chrono = { version = "0.4", default-features = false, features = [
     "std",
     "clock",
